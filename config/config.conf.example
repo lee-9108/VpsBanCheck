@@ -1,0 +1,3 @@
+# VpsBanCheck configuration example
+# v1.0.0 currently uses safe built-in checks; this file is reserved for future options.
+# No remote scanning, credential attempts, automatic blocking, or cleanup is performed.
